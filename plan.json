@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "current_feature": "setup-skeleton",
+  "features": [
+    {
+      "id": "setup-skeleton",
+      "title": "Project skeleton setup",
+      "status": "done",
+      "acceptance": [
+        "FastAPI backend scaffold with /health endpoint",
+        "React frontend scaffold with Vite + StyleX",
+        "Basic project structure with package.json and requirements.txt"
+      ],
+      "implementation": ["axiom_observatory_145/app.py", "axiom_observatory_145/frontend/"],
+      "tests": ["axiom_observatory_145/tests/test_health.py"]
+    }
+  ]
+}
