@@ -15,6 +15,16 @@ async def health():
     """Health check endpoint."""
     return {"status": "ok", "service": "axiom-observatory-145"}
 
+# Info endpoint
+@app.get("/info", tags=["info"])
+async def info():
+    """Service info endpoint."""
+    return {
+        "service": "axiom-observatory-145",
+        "version": "0.1.0",
+        "description": "An open source design system that's fully customizable and agent ready",
+    }
+
 # Serve static files from the React build at /app path (not root)
 frontend_dist = "/var/lib/alan-portfolio/workspaces/alan/axiom-observatory-145/frontend/dist"
 if os.path.isdir(frontend_dist):
