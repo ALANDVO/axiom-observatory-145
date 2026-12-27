@@ -3,10 +3,15 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import JSONResponse
 import os
 
+# Read version from VERSION file at repo root
+version_path = os.path.join(os.path.dirname(__file__), "..", "VERSION")
+with open(version_path, "r") as f:
+    __version__ = f.read().strip()
+
 app = FastAPI(
     title="axiom-observatory-145",
     description="An open source design system that's fully customizable and agent ready",
-    version="0.1.0",
+    version=__version__,
 )
 
 # Health endpoint MUST be registered BEFORE static mount
@@ -21,7 +26,7 @@ async def info():
     """Service info endpoint."""
     return {
         "service": "axiom-observatory-145",
-        "version": "0.1.0",
+        "version": __version__,
         "description": "An open source design system that's fully customizable and agent ready",
     }
 

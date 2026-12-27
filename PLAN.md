@@ -10,10 +10,14 @@ continue-implementation
 
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+
+Implementation: `axiom_observatory_145/app.py - version read from VERSION file`, `axiom_observatory_145/tests/test_info.py - updated version assertion`
+
+Tests: `axiom_observatory_145/tests/test_health.py`, `axiom_observatory_145/tests/test_info.py`
 
 ---
 
