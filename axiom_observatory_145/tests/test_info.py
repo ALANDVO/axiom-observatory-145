@@ -9,5 +9,5 @@ def test_info_endpoint():
         assert response.status_code == 200
         data = response.json()
         assert data["service"] == "axiom-observatory-145"
-        assert data["version"] == "1.1.0"
+        assert data["version"] == "1.2.0"
         assert "description" in data
